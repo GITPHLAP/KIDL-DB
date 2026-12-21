@@ -1,4 +1,4 @@
-FROM redgate/flyway:13.5.0-alpine 
+FROM redgate/flyway:13.15.0-alpine 
 
 COPY ./scripts /flyway/sql
 
